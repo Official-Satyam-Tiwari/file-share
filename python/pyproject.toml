@@ -1,0 +1,36 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "phonebeam"
+dynamic = ["version"]
+description = "Send files and text from your terminal to your phone (iPhone or Android) by QR code, end-to-end encrypted, no app needed."
+readme = "README.md"
+requires-python = ">=3.9"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "Satyam Tiwari" }]
+keywords = ["file transfer", "send files to phone", "pc to phone", "qr code", "encrypted", "airdrop alternative", "iphone", "android", "cli"]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Environment :: Console",
+  "Intended Audience :: End Users/Desktop",
+  "Operating System :: OS Independent",
+  "Programming Language :: Python :: 3",
+  "Topic :: Communications :: File Sharing",
+  "Topic :: Security :: Cryptography",
+  "Topic :: Utilities",
+]
+dependencies = ["cryptography>=41", "qrcode>=7"]
+
+[project.urls]
+Homepage = "https://official-satyam-tiwari.github.io/phonebeam/"
+Source = "https://github.com/Official-Satyam-Tiwari/file-share"
+Issues = "https://github.com/Official-Satyam-Tiwari/file-share/issues"
+
+[project.scripts]
+phonebeam = "phonebeam.cli:main"
+
+[tool.setuptools.dynamic]
+version = { attr = "phonebeam.__version__" }

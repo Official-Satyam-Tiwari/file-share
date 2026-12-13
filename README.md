@@ -14,6 +14,9 @@ tools/make_icons.py  regenerates the icons and og-phonebeam.png (needs Pillow)
 scripts/serve.ps1    local server at http://127.0.0.1:8765/
 scripts/deploy.ps1   copies app/ into ../My_Website/phonebeam/
 og-phonebeam.png     social preview image (lives in the site's assets/img/)
+python/              `pip install phonebeam`: terminal client (same protocol, via the relay)
+STORE.md             Microsoft Store + PyPI publishing guide
+LAUNCH.md            launch posts
 ```
 
 ## Develop
